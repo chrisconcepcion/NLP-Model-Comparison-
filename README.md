@@ -38,9 +38,11 @@ notebook: This tool lets us use a Jupyter Notebook. A notebook is a file that le
 
 
 Install the required packages:
-
+### This is for Part 1 - Data Prep
 pip install -r requirements.txt
 
+### This is for Part 2 - Creating and Training our Model
+pip install -r requirements2.txt
 
 Download NLTK Data:
 The NLTK library requires specific data packages for its functions. You can download these by running the following Python commands once:
